@@ -70,4 +70,4 @@ https://oauth.vk.com/authorize?client_id=2685278&scope=audio,wall,friends,messag
 
 ## 📄 Лицензия
 
-MIT License. Создано для сообщества пользователей ретро-устройств Apple.
+MITNC-1.0 (MIT + NO CLAUDE). См. [LICENSE](LICENSE). Создано для сообщества пользователей ретро-устройств Apple.
